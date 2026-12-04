@@ -1,0 +1,11 @@
+{
+  "app": "App Ngân hàng Hóa học",
+  "kind": "bank-manifest",
+  "bankVersion": 1,
+  "bankUpdatedAt": "2026-12-03",
+  "questionCount": 3414,
+  "file": "bank-v1.json",
+  "url": "https://github.com/hungbuihb-design/app-ngan-hang-hoa-hoc-releases/releases/download/bank-v1/bank-v1.json",
+  "sha256": "ef09c7a3852c6025486f255a2c84f902894b2129e074d6f4d73a00226ed8d34f",
+  "notes": "Ngân hàng gộp 3.414 câu (Hóa 12 + Hóa 11 + Hóa 10 + Ôn tập đầu năm Lớp 10), đã sửa đáp án. Đây là bank v1 — bản phát hành cùng app 0.3.0/0.4.0."
+}
