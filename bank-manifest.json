@@ -1,11 +1,11 @@
 {
   "app": "App Ngân hàng Hóa học",
   "kind": "bank-manifest",
-  "bankVersion": 1,
-  "bankUpdatedAt": "2026-12-03",
-  "questionCount": 3414,
-  "file": "bank-v1.json",
-  "url": "https://github.com/hungbuihb-design/app-ngan-hang-hoa-hoc-releases/releases/download/bank-v1/bank-v1.json",
-  "sha256": "ef09c7a3852c6025486f255a2c84f902894b2129e074d6f4d73a00226ed8d34f",
-  "notes": "Ngân hàng gộp 3.414 câu (Hóa 12 + Hóa 11 + Hóa 10 + Ôn tập đầu năm Lớp 10), đã sửa đáp án. Đây là bank v1 — bản phát hành cùng app 0.3.0/0.4.0."
+  "bankVersion": 4,
+  "bankUpdatedAt": "2026-12-05",
+  "questionCount": 18096,
+  "file": "bank-v4.json",
+  "url": "https://github.com/hungbuihb-design/app-ngan-hang-hoa-hoc-releases/releases/download/bank-v4/bank-v4.json",
+  "sha256": "04b5f75d5e4716aa45fc900bb998353b964e26633fffc90a7fe8fbf7388daa1e",
+  "notes": "Ngân hàng gộp 18096 câu (Hóa 10: 3851, Hóa 11: 6265, Hóa 12: 4231, KHTN 6: 512, KHTN 7: 514, KHTN 8: 1181, KHTN 9: 1542), gộp đợt 6 ngày 2026-12-05, chuyên đề + 54 đề thi thử + 10 gói HSG. Đây là bank v4 — chưa push, chờ thầy duyệt phát hành."
 }
