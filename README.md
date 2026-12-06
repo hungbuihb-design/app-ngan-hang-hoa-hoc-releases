@@ -13,7 +13,7 @@ cài đặt, file cập nhật app và file ngân hàng câu hỏi.
 |---|---|
 | `bank-manifest.json` | Manifest ngân hàng hiện tại: phiên bản bank, số câu, link tải file bank JSON, mã sha256 kiểm tra. App đọc file này (qua raw.githubusercontent.com) để biết có bank mới không. |
 | `bank-vN.json` (asset của Release `bank-vN`) | File ngân hàng đầy đủ của phiên bản N (vd `bank-v1.json` = 3.414 câu). |
-| `App Ngân hàng Hóa học Setup X.Y.Z.exe` (asset của Release `vX.Y.Z`) | File cài đặt app bản X.Y.Z. |
+| `App-Ngan-hang-Hoa-hoc-Setup-X.Y.Z.exe` (asset của Release `vX.Y.Z`) | File cài đặt app bản X.Y.Z. Tên file asset dùng dạng ASCII không dấu (vd `App-Ngan-hang-Hoa-hoc-Setup-0.4.2.exe`) vì GitHub tự đổi tên file asset có ký tự tiếng Việt khi upload (vd thành `App.Ngan.hang.Hoa.h.c.Setup.0.4.2.exe`) làm sai tên trong `latest.yml` khiến updater tải lỗi 404 — `latest.yml` phải ghi đúng tên asset ASCII này. |
 | `latest.yml` (asset của Release `vX.Y.Z`) | File mô tả bản app mới cho electron-updater (tự sinh bởi electron-builder). |
 
 ## Cách app cập nhật
@@ -39,5 +39,4 @@ Xem `RELEASE-FLOW.md` trong source app (không public). Tóm tắt:
 - **KHÔNG tạo Release public đầu tiên khi chưa có duyệt** của thầy (tên
   repo, chế độ public/private, thời điểm phát hành).
 - **KHÔNG push source code app** lên repo này.
-- License secret trong app hiện vẫn là SAMPLE — phải đổi thành secret thật
-  và cấp lại mã cho thầy trước khi bán.
+- License secret trong app đã xoay sang khóa thật ngày 2026-12-05 (xem `LICENSE-DESIGN.md`). Khóa thật KHÔNG có trong repo này và không được push lên đây.
